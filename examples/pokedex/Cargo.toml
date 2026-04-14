@@ -20,7 +20,7 @@ version = "0.12"
 features = ["json"]
 
 [dependencies.rand]
-version = "0.8"
+version = "0.9"
 
 [dependencies.getrandom]
 version = "0.2"
